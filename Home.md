@@ -20,7 +20,18 @@ Kore interfaces with hardware and operating systems at the lowest possible level
 
 Kore applications not only run on a lot of systems but also run conveniently on as many specific configurations as possible. The graphics interface is purely shader based, which currently rules out very old systems (which is planned to be addressed by providing multiple graphics interfaces). Android compatibility goes back to version 2.2. by interfacing with Java for APIs which were not provided natively in earlier Android versions. Kore does not depend on any libraries which are not an inherent part of the target systems. The Windows target also does not depend on D3DX, contrary to even most commercial games (shaders for Direct3D are instead compiled to a custom binary format).
 
+## Accompanying Libraries
+
+### kfx
+
+[kfx](https://github.com/KTXSoftware/kfx) is the ANGLE based shader compiler used for Kore applications. It compiles GLSL to binary HLSL shaders or to more specific versions of GLSL.
+
+### kake
+
+[kake](https://github.com/KTXSoftware/kake) is a small build system, similar to premake or cmake. It's perfectly fine to use Kore with other build systems, kake is just a little smaller and a little more convenient by specializing on Kore applications.
+
 ## Systems
+
 * Windows
 * Linux
 * OS X
@@ -29,3 +40,7 @@ Kore applications not only run on a lot of systems but also run conveniently on 
 * WindowsRT
 * HTML5 (using [Emscripten](http://emscripten.org))
 * Console backends have been developed at [KTX](http://www.ktx-software.com), but can not be open sourced due to licensing restrictions.
+
+## License
+
+Kore and kake are available under the zlib license. kfx is available under the same license as ANGLE (BSD like).
