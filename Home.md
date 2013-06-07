@@ -32,7 +32,7 @@ Kore applications not only run on a lot of systems but also run conveniently on 
 
 ## Users
 
-* [Kha](http://kha.ktxsoftware.com) - Kore is the base for all native platform targets in Kha.
+* [Kha](http://kha.ktxsoftware.com) - All native platform targets use Kore as their base.
 
 ## Systems
 
@@ -43,7 +43,7 @@ Kore applications not only run on a lot of systems but also run conveniently on 
 * iOS
 * WindowsRT
 * HTML5 (using [Emscripten](http://emscripten.org))
-* Console backends have been developed at [KTX](http://www.ktx-software.com), but can not be open sourced due to licensing restrictions.
+* Game console backends have been developed at [KTX](http://www.ktx-software.com), but can not be open sourced due to licensing restrictions.
 
 ## License
 
