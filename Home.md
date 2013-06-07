@@ -6,15 +6,15 @@ Download the [preview version](http://kore.ktxsoftware.com/kore-preview.zip) or 
 
 ### Minimal platform disparity
 
-Other than being written in C++ Kore provides complete hardware abstraction without being dependent on any standards like OpenGL, which work in slightly different ways on different systems (OpenGL vs OpenGL ES vs WebGL, ...) or are not available at all (fresh Windows installs, consoles,...). Sound is mixed in software, circumventing any delicate differences in Audio API implementations (almost all of today's systems in the end mix sound in software anyway).
+Other than being written in C++, Kore provides complete hardware abstraction without being dependent on any standards like OpenGL, which work in slightly different ways on different systems (OpenGL vs OpenGL ES vs WebGL, ...) or are not available at all (fresh Windows installs, consoles,...). Sound is mixed in software, avoiding any delicate differences in Audio API implementations (almost all of today's systems in the end mix sound in software anyway).
 
 ### Minimal design
 
-Kore is a tiny library that focuses purely on providing the necessary functionality to develop games and multimedia applications without worrying about the details of any particular target system. It is not a game engine, but it is a great starting point for building a game engine or making existing engines/frameworks/sdks/... platform independent.
+Kore is a tiny library that focuses purely on providing the necessary functionality to develop games and multimedia applications without worrying about the details of any particular target system. It is not a game engine, but it is a great starting point for building a game engine or making existing engines/frameworks/SDKs/... platform independent.
 
 ### Maximum performance
 
-Kore interfaces with hardware and operating systems at the lowest possible level. Graphics are implemented using the system's native 3D API. Thanks to Kore's minimal design as little as possible stands between you and your hardware.
+Kore interfaces with hardware and operating systems at the lowest possible level. Graphics are implemented using the system's native 3D API. Thanks to Kore's minimal design, as little as possible stands between you and your hardware.
 
 ### Maximum compatibility
 
