@@ -28,9 +28,9 @@ Kore applications not only run on a lot of systems but also run conveniently on 
 
 ### kake
 
-[kake](https://github.com/KTXSoftware/kake) is a small build system, similar to premake or cmake. It's perfectly fine to use Kore with other build systems, kake is just a little smaller and a little more convenient by specializing on Kore applications.
+[kake](https://github.com/KTXSoftware/kake) is a small build system, similar to premake or cmake, which creates project files for IDEs like Visual Studio and XCode. It's perfectly fine to use Kore with other build systems, kake is just a little smaller and a little more convenient by specializing on Kore applications.
 
-## Users
+## Uses
 
 * [Kha](http://kha.ktxsoftware.com) - All native platform targets use Kore as their base.
 
