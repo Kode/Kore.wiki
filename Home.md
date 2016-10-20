@@ -1,7 +1,5 @@
 Kore is a low level game api and hardware abstraction library and aims at being a modern and fully 3D capable alternative to SDL.
 
-Download the [preview version](http://kore.ktxsoftware.com/kore-preview.zip) or clone our code right here at github.
-
 ## Aims
 
 ### Minimal platform disparity
@@ -22,13 +20,13 @@ Kore applications not only run on a lot of systems but also run conveniently on 
 
 ## Included Tools
 
-### kfx
+### krafix
 
-[kfx](https://github.com/KTXSoftware/kfx) is the ANGLE based shader compiler used for Kore applications. It compiles GLSL to binary HLSL shaders or to more specific versions of GLSL.
+[krafix](https://github.com/KTXSoftware/krafix) is a SPIR-V based shader compiler used for Kore applications. It compiles GLSL to binary HLSL shaders or to more specific versions of GLSL.
 
-### kake
+### koremake
 
-[kake](https://github.com/KTXSoftware/kake) is a small build system, similar to premake or cmake, which creates project files for IDEs like Visual Studio and XCode. It's perfectly fine to use Kore with other build systems, kake is just a little smaller and a little more convenient by specializing on Kore applications.
+[koremake](https://github.com/KTXSoftware/koremake) is a small build system, similar to premake or cmake, which creates project files for IDEs like Visual Studio and XCode. It's perfectly fine to use Kore with other build systems, koremake is just a little smaller and a little more convenient by specializing on Kore applications.
 
 ## Uses
 
@@ -43,8 +41,7 @@ Kore applications not only run on a lot of systems but also run conveniently on 
 * iOS
 * WindowsRT
 * HTML5 (using [Emscripten](http://emscripten.org))
-* Game console backends have been developed at [KTX](http://www.ktx-software.com), but can not be open sourced due to licensing restrictions.
 
 ## License
 
-Kore and kake are available under the zlib license. kfx is available under the same license as ANGLE (BSD like).
+Kore is available under the zlib license.
