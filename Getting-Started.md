@@ -1,4 +1,4 @@
-Git (a versioning system), Node.js (scripting tool used by the included build tool) and a C++ IDE (Visual Studio for Windows, Code::Blocks for Linux, XCode for OSX) should be installed to use Kore.
+Git (a versioning system), Node.js (scripting tool used by the included build tool) and a C++ IDE (Visual Studio for Windows, Code::Blocks or CLion for Linux, XCode for OSX) should be installed to use Kore.
 
 To get started, git clone a Kore project recursively: 
 
