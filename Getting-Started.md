@@ -18,4 +18,7 @@ Relevant for Windows users are:
 - The Visual Studio version -v --visualstudio which can be vs2010, vs2012, vs2013 or vs2015
 - The graphics API -g --graphics, either be direct3d9 (the default), direct3d11, direct3d12, opengl or vulkan
 
-So to create a solution for VS 2013 with OpenGL, you can use "node Kore/make -g opengl -v vs2013".
+So to create a solution for VS 2013 with OpenGL, you can use
+```
+node Kore/make -g opengl -v vs2013
+```
