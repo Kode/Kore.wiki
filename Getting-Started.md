@@ -3,7 +3,7 @@ Git (a versioning system), Node.js (scripting tool used by the included build to
 To get started, git clone a Kore project recursively: 
 
 ```
-git clone --recursive https://github.com/KTXSoftware/Shader-Kore.git
+git clone --recursive https://github.com/Kore-Samples/Shader-Kore.git
 ```
 
 Building a Kore project works in two steps:
