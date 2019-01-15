@@ -20,25 +20,28 @@ Kore applications not only run on a lot of systems but also run conveniently on 
 
 ### krafix
 
-[krafix](https://github.com/KTXSoftware/krafix) is a SPIR-V based shader compiler used for Kore applications. It compiles GLSL to binary HLSL shaders or to more specific versions of GLSL.
+[krafix](https://github.com/Kode/krafix) is a SPIR-V based shader compiler used for Kore applications. It compiles GLSL to binary HLSL shaders or to more specific versions of GLSL.
 
 ### koremake
 
-[koremake](https://github.com/KTXSoftware/koremake) is a small build system, similar to premake or cmake, which creates project files for IDEs like Visual Studio and XCode. It's perfectly fine to use Kore with other build systems, koremake is just a little smaller and a little more convenient by specializing on Kore applications.
+[koremake](https://github.com/Kode/koremake) is a small build system, similar to premake or cmake, which creates project files for IDEs like Visual Studio and XCode. It's perfectly fine to use Kore with other build systems, koremake is just a little smaller and a little more convenient by specializing on Kore applications.
 
 ## Uses
 
-* [Kha](http://kha.ktxsoftware.com) - All native platform targets use Kore as their base.
+* [Kha](http://kha.tech) - All native platform targets use Kore as their base.
 
 ## Systems
 
-* Windows
-* Linux
-* OS X
+* Windows (Direct3D 12, Direct3D 11, Direct3D 9, Vulkan or OpenGL)
+* Linux (Vulkan or OpenGL)
+* macOS (Metal or OpenGL)
 * Android
-* iOS
-* WindowsRT
+* iOS (Metal or OpenGL)
+* Universal Windows Platform (Direct3D 12 or Direct3D 11)
 * HTML5 (using [Emscripten](http://emscripten.org))
+* PlayStation 4
+* Xbox One
+* Nintendo Switch
 
 ## License
 
