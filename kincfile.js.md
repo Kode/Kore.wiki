@@ -22,6 +22,10 @@ project.addFile('Sources/**');
 ```
 You can use multiple source folders, including external folders.
 
+## Add a Include folder
+```js
+project.addIncludeDir('include');
+```
 
 ## Add a library to the project
 ```js
