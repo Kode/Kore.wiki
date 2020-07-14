@@ -27,6 +27,11 @@ You can use multiple source folders, including external folders.
 project.addIncludeDir('include');
 ```
 
+## Add a Native Library 
+```js
+project.addLib('libv8_monolith.a');
+```
+
 ## Add a library to the project
 ```js
 project.addLibrary('bullet');
@@ -51,7 +56,7 @@ project.addShaders('Sources/Shaders/**');
 
 ## Add a Conditional Compilation Flag for Kinc builds
 ```js
-project.addCDefine('SOME_DEFINE=1');
+project.addDefine('SOME_DEFINE=1');
 ```
 
 ## Register callbacks for build events
