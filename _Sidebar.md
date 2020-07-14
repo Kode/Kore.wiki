@@ -1,8 +1,9 @@
 ### Table of Contents
 * [[Introduction]]
-  * [[Setting Up an IDE or Editor]]
   * [[Community]]
 * [[Getting Started]]
+  * [[Setting Up an IDE or Editor]]
   * [[kincfile.js]]
+  * [[Debugging]]
 * __System targets__
   * [[Linux]]
