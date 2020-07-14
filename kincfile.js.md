@@ -9,11 +9,11 @@ resolve(project);
 ```
 This set's the Source folders and the Deployment folder, and uses the default configuration for other options. The DebugDir specified will contain the compiled Shader files if ever you had any in the folder specified by addFile.
 
-## Adding Assets
-### Basic
-Set the Assets folder:
+
+## Add a Custom Icon
+Add the `icon.png` file to the root project directory to use it as a new icon. The desired resolution is 512x512 or 1024x1024 for high-dpi monitors. You can also set custom path:
 ```js
-project.addAssets('Assets/**');
+project.icon = 'path/icon.png';
 ```
 
 ## Add a Source folder
@@ -32,31 +32,27 @@ project.addIncludeDir('include');
 project.addLib('libv8_monolith.a');
 ```
 
-## Add a library to the project
-```js
-project.addLibrary('bullet');
-```
-The library needs to be in a folder called 'Libraries' in the root of your project.
-
-You may also define your own libraries folder with:
-
-```js
-project.localLibraryPath = 'libs';
-```
 ## Add a Subproject
 ```js
 await project.addProject(pathToProject);
 ```
-kincmake can integrate other Kinc projects, it will parse their kincfiles and include all sources, shaders and assets. Be aware that `addProject` is asynchronous - use await to synchronize execution.
+kincmake can integrate other Kinc projects, it will parse their kincfiles and include all sources and shaders. Be aware that `addProject` is asynchronous - use await to synchronize execution.
 
 ## Add a Shader folder
 ```js
-project.addShaders('Sources/Shaders/**');
+project.addFiles('Sources/Shaders/**');
 ```
 
 ## Add a Conditional Compilation Flag for Kinc builds
 ```js
 project.addDefine('SOME_DEFINE=1');
+```
+
+alternatively flags for c or cpp can be added like so:
+
+```js
+project.addCFlag('SOME_DEFINE=1');
+project.addCppFlag('KINCY_STUFF=1');
 ```
 
 ## Register callbacks for build events
