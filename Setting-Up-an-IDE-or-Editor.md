@@ -5,4 +5,4 @@ Kinc directly supports numerous C/C++ IDEs (Visual Studio, Xcode, Clion, Code::B
 
 
 ### Setting up Visual Studio Code(Tested on Linux)
-[Visual Studio Code](https://code.visualstudio.com) can be used by installing the [Microsoft cppTools extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) for Intellisense and debugging capabilities. Refer to the debugging section for more information.
+[Visual Studio Code](https://code.visualstudio.com) can be used by installing the [Microsoft cppTools extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) for Intellisense and debugging capabilities. Refer to the [Debugging](https://github.com/Kode/Kinc/wiki/Debugging) section for more information.
