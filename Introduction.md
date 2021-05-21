@@ -35,13 +35,18 @@ Kinc applications not only run on a lot of systems but also run conveniently on 
 * Windows (Direct3D 12, Direct3D 11, Direct3D 9, Vulkan or OpenGL)
 * Linux (Vulkan or OpenGL)
 * macOS (Metal or OpenGL)
+* FreeBSD
 * Android
 * iOS (Metal or OpenGL)
 * Universal Windows Platform (Direct3D 12 or Direct3D 11)
-* HTML5 (using [Emscripten](http://emscripten.org))
-* PlayStation 4
-* Xbox One
-* Nintendo Switch
+* HTML5
+* PlayStation 4*
+* PlayStation 5*
+* Xbox One*
+* Xbox Series X|S*
+* Nintendo Switch*
+
+\* The consoles code is not public, please contact us with prove about being a registered developer with Microsoft/Nintendo/Sony to get access.
 
 ## License
 
