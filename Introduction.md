@@ -46,7 +46,7 @@ Kinc applications not only run on a lot of systems but also run conveniently on 
 * Xbox Series X|S*
 * Nintendo Switch*
 
-\* The consoles code is not public, please contact us with prove about being a registered developer with Microsoft/Nintendo/Sony to get access.
+\* The consoles code is not public. If you are a registered developer with Microsoft/Nintendo/Sony you can contact us to get access.
 
 ## License
 
