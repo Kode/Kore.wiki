@@ -20,7 +20,7 @@ Kinc applications not only run on a lot of systems but also run conveniently on 
 
 ### krafix
 
-[krafix](https://github.com/Kode/krafix) is a SPIR-V based shader compiler used for Kinc applications. It compiles GLSL to binary HLSL shaders or to more specific versions of GLSL.
+[krafix](https://github.com/Kode/krafix) is a shader cross-compiler based on SPIRV-Cross and compiles GLSL 4.5 to HLSL, other versions of GLSL, Metal shading language or whatever else might come up.
 
 ### kincmake
 
