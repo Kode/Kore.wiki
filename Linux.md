@@ -2,11 +2,8 @@ The Linux target creates C++ and OpenGL or Vulkan based project files for Code::
 
 For the C++ compilation to succeed you might need to install some additional packages. For Debian/Ubuntu based distributions this typically looks like:
 
-```
-sudo apt install make g++ libxinerama-dev libxrandr-dev libasound2-dev libxi-dev mesa-common-dev libgl-dev libxcursor-dev libvulkan-dev libudev-dev 
-```
+```sudo apt install make g++ libxinerama-dev libxrandr-dev libasound2-dev libxi-dev mesa-common-dev libgl-dev libxcursor-dev libvulkan-dev libudev-dev```
 
 For Fedora and similar based systems:
-```
-sudo dnf install gcc-c++ libXinerama-devel mesa-libGL-devel alsa-lib-devel libstdc++-static
-```
+
+```sudo dnf install gcc-c++ libXinerama-devel mesa-libGL-devel alsa-lib-devel libstdc++-static```
