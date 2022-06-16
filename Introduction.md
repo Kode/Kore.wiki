@@ -22,7 +22,7 @@ Kinc applications not only run on a lot of systems but also run conveniently on 
 
 [krafix](https://github.com/Kode/krafix) is a shader cross-compiler based on SPIRV-Cross and compiles GLSL 4.5 to HLSL, other versions of GLSL, Metal shading language or whatever else might come up.
 
-### kincmake
+### kmake
 
 [kmake](https://github.com/Kode/kmake) is a small build system, similar to premake or cmake, which creates project files for IDEs like Visual Studio and XCode. It's perfectly fine to use Kinc with other build systems, kmake is just smaller and faster and supports consoles out of the box.
 
