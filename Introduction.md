@@ -24,7 +24,7 @@ Kinc applications not only run on a lot of systems but also run conveniently on 
 
 ### kincmake
 
-[kincmake](https://github.com/Kode/kincmake) is a small build system, similar to premake or cmake, which creates project files for IDEs like Visual Studio and XCode. It's perfectly fine to use Kinc with other build systems, kincmake is just a little smaller and a little more convenient by specializing on Kinc applications.
+[kmake](https://github.com/Kode/kmake) is a small build system, similar to premake or cmake, which creates project files for IDEs like Visual Studio and XCode. It's perfectly fine to use Kinc with other build systems, kmake is just smaller and faster and supports consoles out of the box.
 
 ## Uses
 
@@ -36,10 +36,10 @@ Kinc applications not only run on a lot of systems but also run conveniently on 
 * Linux (Vulkan or OpenGL)
 * macOS (Metal or OpenGL)
 * FreeBSD
-* Android
+* Android (Vulkan or OpenGL)
 * iOS (Metal or OpenGL)
 * Universal Windows Platform (Direct3D 12 or Direct3D 11)
-* HTML5
+* HTML5 (WebGL or WebGPU)
 * PlayStation 4*
 * PlayStation 5*
 * Xbox One*
