@@ -38,6 +38,8 @@ Kinc applications not only run on a lot of systems but also run conveniently on 
 * FreeBSD
 * Android (Vulkan or OpenGL)
 * iOS (Metal or OpenGL)
+* tvOS
+* Raspberry Pi
 * Universal Windows Platform (Direct3D 12 or Direct3D 11)
 * HTML5 (WebGL or WebGPU)
 * PlayStation 4*
