@@ -1,13 +1,17 @@
-Kinc uses a javascript file called `kincfile.js` where you configure your project. A basic `kincfile.js` looks like this:
+Kinc uses a javascript file called `kfile.js` where you configure your project. A basic `kfile.js` looks like this:
 ```js
 var project = new Project('ProjectName');
+
+await project.addProject('Kinc');
 
 project.addFile('Sources/**');
 project.setDebugDir('Deployment');
 
+project.flatten();
+
 resolve(project);
 ```
-This set's the Source folders and the Deployment folder, and uses the default configuration for other options. The DebugDir specified will contain the compiled Shader files if ever you had any in the folder specified by addFile.
+This sets the Source folders and the Deployment folder, and uses the default configuration for other options. The DebugDir specified will contain the compiled Shader files if ever you had any in the folder specified by addFile.
 
 
 ## Add a Custom Icon
@@ -36,11 +40,17 @@ project.addLib('libv8_monolith.a');
 ```js
 await project.addProject(pathToProject);
 ```
-kincmake can integrate other Kinc projects, it will parse their kincfiles and include all sources and shaders. Be aware that `addProject` is asynchronous - use await to synchronize execution.
+kmake can integrate other Kinc projects, it will parse their kfiles and include all sources and shaders. Be aware that `addProject` is asynchronous - use await to synchronize execution.
 
 ## Add a Shader folder
 ```js
 project.addFiles('Sources/Shaders/**');
+```
+
+## Set compiler C/C++ standard version flags
+```js
+project.cStd = 'c11';
+project.cppStd = 'c++17';
 ```
 
 ## Add a Conditional Compilation Flag for Kinc builds
@@ -55,35 +65,9 @@ project.addCFlag('SOME_DEFINE=1');
 project.addCppFlag('KINCY_STUFF=1');
 ```
 
-## Register callbacks for build events
-
-kincfiles can react to specific events during the build process.
-
+## Set specific options for the android target
 ```js
-callbacks.preAssetConversion = () => { };
-callbacks.preShaderCompilation = () => { };
-callbacks.preHaxeCompilation = () => { };
-callbacks.postHaxeCompilation = () => { };
-callbacks.postCppCompilation = () => { };
-```
-
-## Set specific options for the HTML5 target
-```js
-project.targetOptions.html5.disableContextMenu = true;
-project.targetOptions.html5.canvasId = 'my-custom-canvas-id';
-project.targetOptions.html5.scriptName = 'my-custom-script-name';
-project.targetOptions.html5.webgl = false;
-```
-
-## Set the initial window size in html5
-```js
-project.windowOptions.width = 1366;
-project.windowOptions.height = 768;
-```
-
-## Set specific options for the android-native target
-```js
-const android = project.targetOptions.android_native;
+const android = project.targetOptions.android;
 android.package = 'com.example.app';
 android.versionCode = 1;
 android.versionName = '1.0';
@@ -101,16 +85,6 @@ android.buildGradlePath = 'data/android/app/build.gradle';
 android.proguardRulesPath = 'data/android/app/proguard-rules.pro';
 // for files in Android Studio project-level dir
 android.customFilesPath = 'data/android/files';
-```
-
-## Set specific options for the android (Java) target
-```js
-project.targetOptions.android.package = 'com.example.app';
-// https://developer.android.com/guide/topics/manifest/activity-element.html#screen
-project.targetOptions.android.screenOrientation = 'portrait';
-project.targetOptions.android.permissions = ['android.permission.INTERNET'];
-// https://developer.android.com/guide/topics/manifest/manifest-element#install
-project.targetOptions.android.installLocation = "auto";
 ```
 
 ## Set specific options for the iOS target
