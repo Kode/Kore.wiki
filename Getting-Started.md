@@ -17,7 +17,7 @@ To get an overview of options, use the --help option.
 Relevant for Windows users are:
 
 - The Visual Studio version -v --visualstudio which can be vs2010, vs2012, vs2013, vs2015, vs2017, vs2019 or vs2022 (default)
-- The graphics API -g --graphics, either be direct3d9, direct3d11 (default), direct3d12, opengl, vulkan
+- The graphics API -g --graphics, either be direct3d9, direct3d11, direct3d12 (default), opengl, vulkan
 
 So to create a solution for VS 2013 with OpenGL, you can use
 ```
