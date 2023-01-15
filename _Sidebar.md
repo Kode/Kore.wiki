@@ -3,7 +3,7 @@
   * [[Community]]
 * [[Getting Started]]
   * [[Setting Up an IDE or Editor]]
-  * [[kincfile.js]]
+  * [[kfile.js]]
   * [[Debugging]]
 * __System targets__
   * [[Linux]]
