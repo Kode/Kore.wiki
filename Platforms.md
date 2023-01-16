@@ -9,7 +9,7 @@ Kinc supports the following platforms
 |tvOS|tvos|Metal(default), OpenGL|
 |Android|android|Vulkan(default), OpenGL|
 |Linux|linux|Vulkan(default), OpenGL|
-|FreeBSD|freebsd|OpenGL(default), Vulkan|
+|FreeBSD|freebsd|OpenGL(default)|
 |Tizen|tizen|OpenGL(default)|
 |Raspberry Pi|pi|OpenGL(default)|
 |Emscripten|emscripten|WebGL(default), WebGPU|
