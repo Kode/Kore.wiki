@@ -1,4 +1,4 @@
-The Linux target creates project-files for Code::Blocks and CLion in addition to a Ninja-file. To make the CLion project work it can be necessary to restart CLion once after loading the project.
+The Linux-target creates project-files for Code::Blocks and CLion in addition to a Ninja-file. To make the CLion-project work it can be necessary to restart CLion once after loading the project.
 
 For compilation to succeed you might need to install some additional packages. For Debian/Ubuntu-based distributions this typically looks like:
 
