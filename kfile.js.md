@@ -97,3 +97,9 @@ project.targetOptions.ios.build = '1';
 ```
 
 (to find your development team ID, visit https://developer.apple.com/account/#/membership and use the alphanumeric code under **Team ID**)
+
+## Set specific options for the Linux target
+```js
+project.addDefine('KINC_NO_WAYLAND');  // to force not using Wayland
+project.addDefine('KINC_WAYLAND_APP_ID="my-custom-app-id"');  // Override the default app-id
+```
