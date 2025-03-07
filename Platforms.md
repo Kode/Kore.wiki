@@ -1,4 +1,4 @@
-Kinc supports the following platforms
+Kore supports the following platforms
 
 |Platform|Targetname|Graphics Backends|
 |--------|----------|-----------------|
@@ -24,4 +24,4 @@ Kinc supports the following platforms
 
 The "Targetname" can be provided to kmake via the `--target` (or `-t`) option. If no target is provided kmake will default to the host platform. If a different graphics backend than the default is desired it can be similarly passed (in lowercase) via the `--graphics` (or `-g`) flag.
 
-For example to generate an Emscripten project with WebGPU backend use `./Kinc/make -t emscripten -g webgpu`
+For example to generate an Emscripten project with the WebGPU backend use `./Kore/make -t emscripten -g webgpu`
