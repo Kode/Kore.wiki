@@ -1,8 +1,8 @@
-Kinc uses a javascript file called `kfile.js` where you configure your project. A basic `kfile.js` looks like this:
+Kore uses a javascript file called `kfile.js` where you configure your project. A basic `kfile.js` looks like this:
 ```js
 var project = new Project('ProjectName');
 
-await project.addProject('Kinc');
+await project.addProject(findKore());
 
 project.addFile('Sources/**');
 project.setDebugDir('Deployment');
@@ -40,7 +40,7 @@ project.addLib('libv8_monolith.a');
 ```js
 await project.addProject(pathToProject);
 ```
-kmake can integrate other Kinc projects, it will parse their kfiles and include all sources and shaders. Be aware that `addProject` is asynchronous - use await to synchronize execution.
+kmake can integrate other Kore projects, it will parse their kfiles and include all sources and shaders. Be aware that `addProject` is asynchronous - use await to synchronize execution.
 
 ## Add a Shader folder
 ```js
@@ -53,7 +53,7 @@ project.cStd = 'c11';
 project.cppStd = 'c++17';
 ```
 
-## Add a Conditional Compilation Flag for Kinc builds
+## Add a Conditional Compilation Flag for Kore builds
 ```js
 project.addDefine('SOME_DEFINE=1');
 ```
@@ -62,7 +62,7 @@ alternatively flags for c or cpp can be added like so:
 
 ```js
 project.addCFlag('SOME_DEFINE=1');
-project.addCppFlag('KINCY_STUFF=1');
+project.addCppFlag('SOME_STUFF=1');
 ```
 
 ## Set specific options for the android target
@@ -100,6 +100,6 @@ project.targetOptions.ios.build = '1';
 
 ## Set specific options for the Linux target
 ```js
-project.addDefine('KINC_NO_WAYLAND');  // to force not using Wayland
-project.addDefine('KINC_WAYLAND_APP_ID="my-custom-app-id"');  // Override the default app-id
+project.addDefine('KORE_NO_WAYLAND');  // to force not using Wayland
+project.addDefine('KORE_WAYLAND_APP_ID="my-custom-app-id"');  // Override the default app-id
 ```
