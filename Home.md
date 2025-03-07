@@ -8,6 +8,7 @@ Kinc is a low level game api and hardware abstraction library and aims at being 
       * [[Setting Up an IDE or Editor]]
       * [[kfile.js]]
       * [[Debugging]]
-    * [API](http://kinc.tech/api/)
+    * [API v2](http://kinc.tech/api2/)
+    * [API v3](http://kinc.tech/api3/)
     * System targets
       * [[Linux]]
