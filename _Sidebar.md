@@ -6,6 +6,7 @@
   * [[Setting Up an IDE or Editor]]
   * [[kfile.js]]
   * [[Debugging]]
-* [API](http://kinc.tech/api/)
+* [API v2](http://kinc.tech/api2/)
+* [API v3](http://kinc.tech/api3/)
 * __System targets__
   * [[Linux]]
